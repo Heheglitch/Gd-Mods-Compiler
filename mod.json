@@ -1,0 +1,69 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "penguini.buttonspawner",
+	"name": "ButtonSpawner",
+	"version": "v1.0.0",
+	"developer": "Penguini",
+	"description": "Just spawn a button duh",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"spawn-key": {
+			"name": "Spawn Keybind",
+			"description": "Key used to spawn or remove the button.",
+			"type": "keybind",
+			"default": "B"
+		},
+		"button-text": {
+			"name": "Button Text",
+			"description": "The text displayed on the spawned button.",
+			"type": "string",
+			"default": "Click Me!"
+		},
+		"button-sprite": {
+			"name": "Button Sprite",
+			"description": "Visual background style for the button.",
+			"type": "string",
+			"default": "GJ_button_01.png",
+			"one-of": [
+				"GJ_button_01.png",
+				"GJ_button_02.png",
+				"GJ_button_03.png",
+				"GJ_button_04.png",
+				"GJ_button_05.png",
+				"GJ_button_06.png"
+			]
+		},
+		"button-scale": {
+			"name": "Button Scale",
+			"description": "Size of the spawned button.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.2,
+			"max": 3.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.1
+			}
+		},
+		"bounce-multiplier": {
+			"name": "Bounce Multiplier",
+			"description": "How much the button bounces when you press it.",
+			"type": "float",
+			"default": 1.26,
+			"min": 0.5,
+			"max": 2.5,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05
+			}
+		}
+	}
+}
